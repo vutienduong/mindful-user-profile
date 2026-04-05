@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Celestial Profile - Avery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "background": "#0a0c14",
+            "surface": "#111417",
+            "primary": "#bac3ff",
+            "secondary": "#debbe4",
+            "on-surface": "#e1e2e7",
+            "on-surface-variant": "#c4c6d0",
+            "outline": "#454652",
+            "primary-container": "rgba(26, 35, 126, 0.4)",
+            "surface-container": "#1c1e26",
+            "surface-container-low": "#111417",
+            "error": "#ffb4ab",
+          },
+          "borderRadius": {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline": ["Noto Serif"],
+            "body": ["Manrope"],
+            "label": ["Manrope"],
+            "notoSerif": ["Noto Serif"],
+            "manrope": ["Manrope"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .celestial-glow {
+      box-shadow: 0 0 30px rgba(186, 195, 255, 0.1);
+    }
+    .glass-card {
+      background: rgba(28, 30, 38, 0.6);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(186, 195, 255, 0.05);
+    }
+    .stat-glow {
+      background: linear-gradient(135deg, rgba(26, 35, 126, 0.3) 0%, rgba(13, 15, 30, 0.1) 100%);
+      border: 1px solid rgba(222, 187, 228, 0.1);
+    }
+    .profile-gradient {
+      background: radial-gradient(circle at center, rgba(186, 195, 255, 0.15) 0%, transparent 70%);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30 selection:text-primary">
+<!-- TopNavBar Implementation from {{DATA:COMPONENTS:COMPONENTS_5}} -->
+<nav class="fixed top-0 w-full z-50 bg-[#111417]/60 backdrop-blur-3xl shadow-[0_32px_64px_rgba(0,16,92,0.08)]">
+<div class="flex justify-between items-center px-8 h-20 w-full max-w-7xl mx-auto">
+<a href="index.html" class="text-2xl font-bold tracking-tighter text-[#bac3ff] font-headline">Celestial</a>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#e1e2e7]/70 hover:text-[#e1e2e7] transition-colors duration-400 font-headline text-lg tracking-tight cursor-pointer active:opacity-70" href="index.html">Explore</a>
+<a class="text-[#e1e2e7]/70 hover:text-[#e1e2e7] transition-colors duration-400 font-headline text-lg tracking-tight cursor-pointer active:opacity-70" href="#">Library</a>
+<a class="text-[#e1e2e7]/70 hover:text-[#e1e2e7] transition-colors duration-400 font-headline text-lg tracking-tight cursor-pointer active:opacity-70" href="#">Practice</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-[#bac3ff] cursor-pointer hover:bg-[#1a237e]/20 p-2 rounded-full transition-all duration-400">settings</button>
+<a href="profile.html" class="w-10 h-10 rounded-full border-2 border-[#bac3ff] overflow-hidden scale-95 active:scale-90 transition-transform block">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Close-up portrait of a woman with a peaceful expression in soft natural morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPIzOKmxL1_8Prw2NdU_oxbk6ZeGZf5bwizSiXsqJNZMf-mCzYoMxHt5RVqhoPONuW9-esFilTlvEsQwYXHKulQa0bdVFDH5qhj_hEZ7jZKXibmNXSkxkKrJCNJOvvEDQsgjakK56eOQgUPtkMotmbmjB7oHOED64QwqtgPdpj2oECAygBdiY59XvheVefCXtyNKHmTJmAR1PZH1wS_I0JeNjjXV2DLx5KtR5g43W_Mc1XAh5oI25FLTAN1k0WJvoT4XnGa7jyZVs"/>
+</a>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-8 py-32">
+<!-- Profile Header: Celestial Indigo theme -->
+<header class="flex flex-col items-center text-center mb-20 relative">
+<div class="absolute inset-0 profile-gradient pointer-events-none"></div>
+<div class="relative mb-8">
+<div class="absolute inset-0 bg-primary/20 rounded-full scale-110 blur-2xl"></div>
+<img alt="Avery" class="relative w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-4 border-surface-container-low celestial-glow" data-alt="Profile photo of a serene woman with gentle features, warm sunlight filtering through leaves in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsG6XknwG6SdWUVnpdYMone7JTsGueKMz6weDt7AlEw8V9o-Uc9YLcLDOQWmfqSIE41F-cPZ4u5WZjDMoLydjSZnV-IrtFMQuSMJ4KYcdOcYV161JHWidLclyTXKUqZJGRp-W7w--Zw_FVH-rYjQnJGdtSytWQ25Xg3x_j9wKxSPJGKTv43K-RNcmjdFB6DMHbmsAgOgwpZ9vGspUxVjxx-CAFQevXH3s89_ij69hxH3TNLorNwvl4K735Zxi3sJ1RL__s9eHswK0"/>
+</div>
+<h1 class="font-headline text-5xl md:text-6xl text-on-surface mb-4">Avery</h1>
+<p class="font-notoSerif italic text-xl text-secondary max-w-md">Finding peace in the daily rhythm.</p>
+</header>
+<!-- Mindfulness Stats: Tonal Partitioning with Translucent Purple Glow -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+<div class="stat-glow p-10 rounded-xl flex flex-col items-center text-center backdrop-blur-md">
+<span class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-2">Total Sessions</span>
+<span class="font-headline text-4xl text-primary">42</span>
+</div>
+<div class="stat-glow p-10 rounded-xl flex flex-col items-center text-center backdrop-blur-md">
+<span class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-2">Minutes Meditated</span>
+<span class="font-headline text-4xl text-primary">840</span>
+</div>
+<div class="stat-glow p-10 rounded-xl flex flex-col items-center text-center backdrop-blur-md">
+<span class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-2">Current Streak</span>
+<span class="font-headline text-4xl text-primary">12 days</span>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Recent Journey: List Layout with Deep Indigo Accents -->
+<div class="lg:col-span-7">
+<div class="flex justify-between items-baseline mb-10">
+<h2 class="font-headline text-3xl text-on-surface">Recent Journey</h2>
+<button class="text-primary font-label font-medium hover:text-secondary transition-colors">View all</button>
+</div>
+<div class="space-y-8">
+<!-- Journey Item 1 -->
+<div class="group flex items-center gap-6 cursor-pointer hover:bg-surface-container/30 p-4 -m-4 rounded-xl transition-all duration-300">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 border border-outline/30">
+<img alt="Morning Dew" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Foggy forest morning with sunlight piercing through tall pine trees and soft mist on the ground" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA78Wp8d_Y2YNTC28W12pPnUKQGhDt02_8lSofC1oISfLrix-39o85dg2-8NtY_x5kaPSDeg2CnM1LP4OWDr7ZH2R-LUkM5NhtBYqJOerQII1VXnct-mw8dEDpPzyNpyFjqiQ1mw0rbpaIhzok1hN2t08hRtNGMDM9skABO0CsG6DiSVs1LYMRzCP5p8FTb7hZE_iHxQq-CPgtQvGs-r77dd1VDAoACBFDP6X9N1qu_ICULOKnGtQk8uciA-g1h6rthwO4710rbi74"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline text-xl text-on-surface group-hover:text-primary transition-colors">Morning Stillness</h3>
+<p class="text-on-surface-variant text-sm font-label">15 mins • Oct 24, 2024</p>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+<!-- Journey Item 2 -->
+<div class="group flex items-center gap-6 cursor-pointer hover:bg-surface-container/30 p-4 -m-4 rounded-xl transition-all duration-300">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 border border-outline/30">
+<img alt="Sunset Breath" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Golden hour sunset over calm ocean waves with a purple and orange sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-kZxgbuh3_83XkLzLsAhLwR7z_OSp9iVNRSe80TQuUGRv9SHXlcLUY99vxqPHt3_81TEzT9RuXZeSuuXdNgwChiq1CmTrLvl9QbKTIwpDyxk6xhO4c0KuLLo_jTdFIaLRM1AB59ORUkCt5ynVH_t0ba6JKGD_p0yNLy3OX_LnI4Ne41zUTd67N9ajWcFT_Q_J6pa4StuR5xzGQ0ZAAXBKuvXopg0tVyzlt5BUjU-jygpouNjYjteSXPi-5sN-yCf8RBLn-yJ-WIU"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline text-xl text-on-surface group-hover:text-primary transition-colors">Evening Reflection</h3>
+<p class="text-on-surface-variant text-sm font-label">10 mins • Oct 23, 2024</p>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+<!-- Journey Item 3 -->
+<div class="group flex items-center gap-6 cursor-pointer hover:bg-surface-container/30 p-4 -m-4 rounded-xl transition-all duration-300">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 border border-outline/30">
+<img alt="Forest Walk" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Lush green fern leaves in a temperate rainforest with dappled sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd1Ae6HfXrDGVHyW6KHw71D2lG5ZigCbMmfX4pRH0BNJMM4GO_Ycq5yqRfTow7RWDDvQASo7UDVu5pt6Kk2UpTybrXZjSuU-vwRcUdZDdXw_IZxDCn7RPMfTJatt-774lZyd9v0RKhdPjSeZmArPHr3xXa_GRr_wvLyvB006D7vAuff0OtZRV3w2wgMbDqNn-RYlWDCVZmHbLX7MA6Bi98SGI-2bwhRpLPVJjemVIvccNrv8guTk2Ly3XFZUB5zwpAvxhZBBUE-Vk"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline text-xl text-on-surface group-hover:text-primary transition-colors">Deep Focus</h3>
+<p class="text-on-surface-variant text-sm font-label">20 mins • Oct 21, 2024</p>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Account & Settings: Celestial Glass Hierarchy -->
+<div class="lg:col-span-5">
+<div class="glass-card p-10 rounded-xl">
+<h2 class="font-headline text-2xl mb-8 text-on-surface">Account &amp; Settings</h2>
+<div class="space-y-6">
+<button class="w-full flex items-center justify-between text-on-surface group py-2 px-3 rounded-lg hover:bg-primary/5 transition-all">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">person</span>
+<span class="font-label font-medium">Edit Profile</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 group-hover:text-primary transition-all">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between text-on-surface group py-2 px-3 rounded-lg hover:bg-primary/5 transition-all">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">notifications</span>
+<span class="font-label font-medium">Notification Preferences</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 group-hover:text-primary transition-all">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between text-on-surface group py-2 px-3 rounded-lg hover:bg-primary/5 transition-all">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">credit_card</span>
+<span class="font-label font-medium">Subscription</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 group-hover:text-primary transition-all">chevron_right</span>
+</button>
+<div class="pt-4 border-t border-outline/30">
+<button class="w-full flex items-center gap-4 text-error py-2 px-3 rounded-lg hover:bg-error/5 transition-all">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label font-medium">Log Out</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Favorites: Bento Grid with Dark Celestial Overlay -->
+<section class="mt-24 mb-24">
+<h2 class="font-headline text-3xl mb-10 text-on-surface">Favorites</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<!-- Fav Card 1 -->
+<div class="group relative aspect-square rounded-xl overflow-hidden celestial-glow cursor-pointer border border-outline/20">
+<img alt="Mountain Peak" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Wide shot of majestic green mountain peaks under a soft hazy sky at dawn" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvTCFT6I9ZxDHrMrS9sZaD-MZx5DHvZfFdzxhSVZp-1A4J_HWZ8kXjnJYTdg8FDNnYVXLRz6JSiaDLN4xMjPZKtQze_9A0A_vdNnctp_OlzuGPjY9xhVbVQJEpFnQ6Sq6-1KlLcAYdB6MT0dC1NGLPHO-ILFnxeHZLD_07t88yS5E4AK6DnJRdAHh48MuANhNDfKzAsE6Fodj9zYPr4zpk2rGDyJpR3ERb7dzAhNauGVGHRIJrFIkAlxN7Bf-A5_8fjGQY39cL7Co"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0a0c14]/90 via-[#0a0c14]/20 to-transparent opacity-80"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<h4 class="font-headline text-[#e1e2e7] text-lg leading-tight group-hover:text-primary transition-colors">Peak Presence</h4>
+</div>
+</div>
+<!-- Fav Card 2 -->
+<div class="group relative aspect-square rounded-xl overflow-hidden celestial-glow cursor-pointer border border-outline/20">
+<img alt="Lake Side" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Symmetrical view of a mirror-like lake reflecting snow-capped mountains in serene daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrpWhc4riMLuiEjklUudXYra2PVJJ-ufnuow246H6dQuifTYULcgx9BWT2LeEGWoF6gjtX6dgfdMYru2e6kefe2RljMECZ_EVMPKppuVhuoVDEwdoradWl_Uv9I6nqkDlTm1uI0GALqiwhuTT66In0cs5TMZ6MKkBSMJ9NtdoxZ1HKlFQqyn2UrYyGSaW4tGrZZXsFCRTL1rYrXhbSxpBjA_Vcb4tjskMYzoLnTL63c97qKXIN2IT2TzwwXo7Qd0sLAXZHpd94jLw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0a0c14]/90 via-[#0a0c14]/20 to-transparent opacity-80"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<h4 class="font-headline text-[#e1e2e7] text-lg leading-tight group-hover:text-primary transition-colors">Quiet Waters</h4>
+</div>
+</div>
+<!-- Fav Card 3 -->
+<div class="group relative aspect-square rounded-xl overflow-hidden celestial-glow cursor-pointer border border-outline/20">
+<img alt="Oak Tree" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Single ancient oak tree in a vast golden field under a soft blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRztxZpkwYZZerbe7PNVZc-5tseAthq1DsPwTeQKppsxP_9__l2R-3a1uhLMH34FUn8yBCMucG-8uPB0l-HiwZZvY3De0Py9gzjJWG26bdy5FzPXeNIQ9ngVhzVNzDZxYBlhwNovReFH1wVeKbNJudi-hrKPF688LSD6-Trqm2eT7aogz5niShJaoN8ils54gjAbGTaQjA1OfhQ9FPv0MOnz7fRfntdYCSpeF2HU7q-gmcvOW-QXMgOozkdjUaELV8cIWnxnv9JTU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0a0c14]/90 via-[#0a0c14]/20 to-transparent opacity-80"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<h4 class="font-headline text-[#e1e2e7] text-lg leading-tight group-hover:text-primary transition-colors">Rooted Self</h4>
+</div>
+</div>
+<!-- Fav Card 4 -->
+<div class="group relative aspect-square rounded-xl overflow-hidden celestial-glow cursor-pointer border border-outline/20">
+<img alt="Coastal Breeze" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of white wildflowers swaying in the wind along a rocky coastal cliff" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjIxjTSMW_NIGcq5H0Bm4sK8uSWuZfkGzDu2I3sbv4H9Mal8h-HiWgfc77iTY5w6QC5w0JFf4cRY2FbMy15F2Wyi5Ulwtbbtp2udRX5dzUEKTqUqCn6UJBZh6qCwDfuRM61Wb0zT5x0JoAkvlSZBSRWAGclShauzGcGRXGuCin8_jmaDpRTFIaUpkhAao9QlHIcEjCYwzGznEt2kXE7NHKHN-PQ6uUBGjI6UOYZ8nsKktCuQNdaZo_V6gLjrmG80QWcCWq4PXFZ60"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#0a0c14]/90 via-[#0a0c14]/20 to-transparent opacity-80"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<h4 class="font-headline text-[#e1e2e7] text-lg leading-tight group-hover:text-primary transition-colors">Coastal Breath</h4>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Implementation from {{DATA:COMPONENTS:COMPONENTS_5}} -->
+<footer class="w-full mt-auto bg-[#111417] border-t border-[#454652]/15">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full max-w-7xl mx-auto">
+<div class="font-headline text-lg font-black text-[#e1e2e7]">Celestial Observer</div>
+<div class="flex gap-8">
+<a class="font-manrope text-sm uppercase tracking-widest text-[#e1e2e7]/50 hover:text-[#debbe4] transition-colors duration-400 opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="font-manrope text-sm uppercase tracking-widest text-[#e1e2e7]/50 hover:text-[#debbe4] transition-colors duration-400 opacity-80 hover:opacity-100" href="#">Terms</a>
+<a class="font-manrope text-sm uppercase tracking-widest text-[#e1e2e7]/50 hover:text-[#debbe4] transition-colors duration-400 opacity-80 hover:opacity-100" href="#">Support</a>
+<a class="font-manrope text-sm uppercase tracking-widest text-[#e1e2e7]/50 hover:text-[#debbe4] transition-colors duration-400 opacity-80 hover:opacity-100" href="#">Our Mission</a>
+</div>
+<div class="font-manrope text-sm uppercase tracking-widest text-[#e1e2e7]/50">
+        © 2024 Celestial Observer. Curated for the infinite.
+      </div>
+</div>
+</footer>
+</body></html>
